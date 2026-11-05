@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "stoneexpansion:block/cut_brick_slab/bottom" },
+        "type=top": { "model": "stoneexpansion:block/cut_brick_slab/top" },
+        "type=double": { "model": "stoneexpansion:block/cut_brick_slab/double" }
+    }
+}

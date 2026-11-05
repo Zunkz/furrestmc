@@ -1,0 +1,7 @@
+{
+	"credit": "Created by peo",
+	"parent": "dds:block/all/90",
+	"textures": {
+		"all": "stoneexpansion:block/smooth_diorite"
+	}
+}

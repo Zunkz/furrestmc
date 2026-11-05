@@ -1,0 +1,7 @@
+{
+	"credit": "Created by Owehttamy",
+	"parent": "dds:block/all/flip",
+	"textures": {
+		"all": "charm:block/arcane_purpur_block"
+	}
+}

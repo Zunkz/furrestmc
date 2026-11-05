@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "minecraft:block/polished_deepslatetop_double_slab_model",
+    "side": "minecraft:block/polished_deepslate_double_slab_model"
+  }
+}

@@ -1,0 +1,5 @@
+{
+    "parent": "block/cube_all",
+    "textures": {"block/cobblestone_double_slab"
+    }
+}

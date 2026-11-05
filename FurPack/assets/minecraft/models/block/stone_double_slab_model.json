@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "minecraft:block/stonetop_double_slab_model",
+    "side": "minecraft:block/stone_double_slab_model"
+  }
+}

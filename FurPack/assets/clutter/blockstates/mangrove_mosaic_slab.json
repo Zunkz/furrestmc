@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "clutter:block/mangrove_mosaic_slab" },
+        "type=top": { "model": "clutter:block/mangrove_mosaic_slab_top" },
+        "type=double": { "model": "clutter:block/double_mangrove_mosaic_slab" }
+    }
+}

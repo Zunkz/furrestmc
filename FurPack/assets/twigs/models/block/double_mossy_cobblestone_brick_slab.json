@@ -1,0 +1,7 @@
+{
+	"credit": "Created by Owehttamy",
+	"parent": "dds:block/all/flip",
+	"textures": {
+		"all": "twigs:block/mossy_cobblestone_bricks"
+	}
+}

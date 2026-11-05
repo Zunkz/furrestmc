@@ -1,0 +1,7 @@
+{
+	"credit": "Created by Owehttamy",
+	"parent": "dds:block/all/flip",
+	"textures": {
+		"all": "twigs:block/smooth_basalt_bricks"
+	}
+}

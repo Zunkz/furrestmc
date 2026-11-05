@@ -1,0 +1,9 @@
+{
+	"credit": "Created by peo",
+	"parent": "dds:block/column/stack/bottom",
+	"textures": {
+		"side": "stoneexpansion:block/cut_granite",
+		"end": "block/polished_granite",
+		"particle": "block/granite"
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"credit": "Created by peo",
+	"parent": "dds:block/all/90",
+	"textures": {
+		"all": "philipsruins:block/bone_bricks"
+	}
+}
