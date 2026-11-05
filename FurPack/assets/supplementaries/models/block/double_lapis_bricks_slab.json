@@ -1,7 +1,0 @@
-{
-	"credit": "Created by peo",
-	"parent": "dds:block/all/90",
-	"textures": {
-		"all": "supplementaries:block/lapis_bricks"
-	}
-}

@@ -1,8 +1,0 @@
-{
-	"credit": "Created by peo",
-	"parent": "dds:block/column/90",
-	"textures": {
-		"side": "stoneexpansion:block/cut_andesite",
-		"end": "stoneexpansion:block/cut_andesite_top"
-	}
-}

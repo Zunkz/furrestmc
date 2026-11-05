@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "type=bottom": { "model": "natures_spirit:block/cut_pink_sandstone_slab/bottom" },
-        "type=top": { "model": "natures_spirit:block/cut_pink_sandstone_slab/top" },
-        "type=double": { "model": "natures_spirit:block/cut_pink_sandstone_slab/double" }
-    }
-}

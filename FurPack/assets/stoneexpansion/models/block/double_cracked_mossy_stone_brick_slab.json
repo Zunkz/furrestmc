@@ -1,7 +1,0 @@
-{
-	"credit": "Created by Owehttamy",
-	"parent": "dds:block/all/flip",
-	"textures": {
-		"all": "stoneexpansion:block/cracked_mossy_stone_bricks"
-	}
-}

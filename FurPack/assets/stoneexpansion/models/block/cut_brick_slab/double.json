@@ -1,8 +1,0 @@
-{
-	"credit": "Created by peo",
-	"parent": "dds:block/column/stack/double",
-	"textures": {
-		"side": "stoneexpansion:block/cut_bricks",
-		"end": "stoneexpansion:block/smooth_bricks"
-	}
-}

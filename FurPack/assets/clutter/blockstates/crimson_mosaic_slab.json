@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "type=bottom": { "model": "clutter:block/crimson_mosaic_slab" },
-        "type=top": { "model": "clutter:block/crimson_mosaic_slab_top" },
-        "type=double": { "model": "clutter:block/double_crimson_mosaic_slab" }
-    }
-}

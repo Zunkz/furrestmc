@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "type=bottom": { "model": "clutter:block/cherry_mosaic_slab" },
-        "type=top": { "model": "clutter:block/cherry_mosaic_slab_top" },
-        "type=double": { "model": "clutter:block/double_cherry_mosaic_slab" }
-    }
-}

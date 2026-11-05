@@ -1,7 +1,0 @@
-{
-	"credit": "Created by Owehttamy",
-	"parent": "dds:block/all/flip",
-	"textures": {
-		"all": "natures_spirit:block/black_kaolin_bricks"
-	}
-}

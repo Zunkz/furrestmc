@@ -1,8 +1,0 @@
-{
-	"credit": "Created by Owehttamy",
-	"parent": "dds:block/column/90",
-	"textures": {
-		"side": "block/blackstone",
-		"end": "block/blackstone_top"
-	}
-}

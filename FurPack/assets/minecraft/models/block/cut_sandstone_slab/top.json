@@ -1,8 +1,0 @@
-{
-	"credit": "Created by Owehttamy",
-	"parent": "dds:block/column/stack/top",
-	"textures": {
-		"side": "block/cut_sandstone",
-		"end": "block/sandstone_top"
-	}
-}

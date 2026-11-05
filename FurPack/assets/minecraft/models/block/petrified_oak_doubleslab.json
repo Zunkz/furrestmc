@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_column",
-  "textures": {
-    "end": "minecraft:block/petrified_oak_doubleslab_top",
-    "side": "minecraft:block/petrified_oak_doubleslab"
-  }
-}

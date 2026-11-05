@@ -1,9 +1,0 @@
-{
-	"credit": "Created by peo",
-	"parent": "dds:block/column/stack/bottom",
-	"textures": {
-		"side": "stoneexpansion:block/cut_diorite",
-		"end": "stoneexpansion:block/smooth_diorite",
-		"particle": "stoneexpansion:block/smooth_diorite"
-	}
-}

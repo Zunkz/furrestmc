@@ -1,7 +1,0 @@
-{
-	"credit": "Created by peo",
-	"parent": "dds:block/all/mirror",
-	"textures": {
-		"all": "clutter:block/birch_mosaic"
-	}
-}

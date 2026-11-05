@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "type=bottom": { "model": "stoneexpansion:block/cut_smoothstone_slab/bottom" },
-        "type=top": { "model": "stoneexpansion:block/cut_smoothstone_slab/top" },
-        "type=double": { "model": "stoneexpansion:block/cut_smoothstone_slab/double" }
-    }
-}

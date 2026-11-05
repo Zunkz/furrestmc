@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "type=bottom": { "model": "stoneexpansion:block/cut_granite_slab/bottom" },
-        "type=top": { "model": "stoneexpansion:block/cut_granite_slab/top" },
-        "type=double": { "model": "stoneexpansion:block/cut_granite_slab/double" }
-    }
-}

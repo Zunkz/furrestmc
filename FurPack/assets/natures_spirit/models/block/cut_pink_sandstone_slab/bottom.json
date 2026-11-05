@@ -1,8 +1,0 @@
-{
-	"credit": "Created by peo",
-	"parent": "dds:block/column/stack/bottom",
-	"textures": {
-		"side": "natures_spirit:block/cut_pink_sandstone",
-		"end": "natures_spirit:block/pink_sandstone_top"
-	}
-}

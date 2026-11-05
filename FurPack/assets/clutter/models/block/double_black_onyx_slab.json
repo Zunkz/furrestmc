@@ -1,7 +1,0 @@
-{
-	"credit": "Created by peo",
-	"parent": "dds:block/all/90",
-	"textures": {
-		"all": "clutter:block/black_onyx_block"
-	}
-}
